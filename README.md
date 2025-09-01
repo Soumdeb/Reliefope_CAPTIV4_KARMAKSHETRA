@@ -77,7 +77,7 @@ Built with cutting-edge technology and a human-first design, Reliefope makes **d
 ## 👨‍💻 Contributors  
 
 🔥 Built with passion by:  
-- **Soumyadeb Nandy** — Backend & API  
+- **Soumyadeb Nandy** (team lead) — Backend & API  
 - **Sharmistha Halder** — Backend (Django)  
 - **Divya Mondal** — Frontend  
 - **Srineeja Bhowmick** — PPT & Content Contribution  
